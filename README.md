@@ -54,9 +54,9 @@ Employees with lower salaries are more likely to leave.
 Early-stage employees (0–2 years) show higher attrition.
 Certain roles like Laboratory Technician and Sales Executive have significantly higher turnover.
 The 26–35 age group is most affected.
-Screenshot/demo
+
+Screenshot/demo ; https://github.com/Areebmirza92/HR-Analytics-dashboard/blob/main/Screenshot%202026-04-24%20025027.png
+
+LinkedIn: https://share.google/Z0DK8fahPExbiplZP
 
 
-LinkedIn: https://linkedin.com/in/your-profile
-
-If you want, I can also tailor this README specifically for resume projects, portfolio, or data analyst interviews.
